@@ -1,4 +1,4 @@
-// server.js - DubFlow (Fixed Timeline Version)
+// server.js - DubFlow (Fixed Timeline Version) - Forced Restart
 // ------------------------------------------------------------
 // This version correctly handles audio timing with proper
 // silence gaps and initial offset
@@ -40,7 +40,7 @@ function cleanTranscriptArray(arr) {
 const { fetchTranscript, validateTranscriptAvailability } = require('./transcript-fetcher');
 
 const app = express();
-const PORT = process.env.PORT || 3001;
+const PORT = process.env.PORT || 3005;
 require('dotenv').config();
 
 // --- Standard audio config ---

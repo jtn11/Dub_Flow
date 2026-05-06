@@ -1,0 +1,5 @@
+[0.50s] There lived a poor farmer who had a goose that laid one golden egg every day.
+[7.85s] The farmer sold the eggs and became rich.
+[15.21s] However, he was a greedy farmer who wanted all the golden eggs at the same time.
+[22.56s] So, he took a knife and cut the goose, but found only one egg inside it.
+[29.92s] As a result, the greedy farmer lost both the goose and the golden eggs, and became poor again.

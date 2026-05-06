@@ -36,7 +36,7 @@ export default function YouTubeDubber() {
     setResult(null);
 
     try {
-      const response = await fetch('http://localhost:3001/api/dub-video', {
+      const response = await fetch('http://localhost:3005/api/dub-video', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -240,7 +240,7 @@ export default function YouTubeDubber() {
                   <video
                     controls
                     className="w-full h-auto max-h-96"
-                    src={`http://localhost:3001${result.downloadUrl}`}
+                    src={`http://localhost:3005${result.downloadUrl}`}
                   >
                     Your browser does not support the video tag.
                   </video>
@@ -250,7 +250,7 @@ export default function YouTubeDubber() {
               {/* Action Buttons */}
               <div className="flex flex-col sm:flex-row gap-4">
                 <a
-                  href={`http://localhost:3001${result.downloadUrl}`}
+                  href={`http://localhost:3005${result.downloadUrl}`}
                   download
                   className="flex-1 bg-gradient-to-r from-green-500 to-emerald-500 hover:from-green-600 hover:to-emerald-600 text-white font-semibold py-3 px-6 rounded-2xl transition-all duration-300 transform hover:scale-105 shadow-xl text-center flex items-center justify-center gap-2"
                 >
